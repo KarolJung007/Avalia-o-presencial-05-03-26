@@ -1,0 +1,64 @@
+#forca {
+    position: relative;
+    height: 200px;
+    margin-bottom: 20px;
+}
+
+.parte {
+    display: none;
+    position: absolute;
+    background-color: black; 
+}
+
+.mostrar {
+    display: block;
+}
+
+#cabeca {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 4px solid black;
+    top: 20px;
+    left: 80px;
+    background: none; 
+}
+
+#corpo {
+    width: 4px;
+    height: 70px;
+    top: 60px;
+    left: 102px;
+}
+
+#braco1 {
+    width: 50px;
+    height: 4px;
+    top: 80px;
+    left: 55px;
+    transform: rotate(30deg);
+}
+
+#braco2 {
+    width: 50px;
+    height: 4px;
+    top: 80px;
+    left: 105px;
+    transform: rotate(-30deg);
+}
+
+#perna1 {
+    width: 50px;
+    height: 4px;
+    top: 140px;
+    left: 58px;
+    transform: rotate(-30deg);
+}
+
+#perna2 {
+    width: 50px;
+    height: 4px;
+    top: 140px;
+    left: 100px;
+    transform: rotate(30deg);
+}
